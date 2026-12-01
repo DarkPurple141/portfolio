@@ -100,9 +100,20 @@
                 <p>{{this.description}}</p>
               </article>
             {{/each}}
+          </section>
+          <h2 class='section-header'>Earlier experience</h2>
+          <section class='earlier'>
+            {{#each earlierJobs}}
+              <article class='job'>
+                <h3><a href='{{this.href}}'>{{this.company}}</a>,
+                  {{this.title}},
+                  {{this.start_date}}-{{this.end_date}}</h3>
+                <p>{{this.description}}</p>
+              </article>
+            {{/each}}
             <article class='job'>
               <h3>Other notables</h3>
-              <p>I'm an occassional OSS contributor, I've co-authored a book on
+              <p>I'm an occasional OSS contributor, I've co-authored a book on
                 the Tour de France, and have appeared on ABC radio, triple j.</p>
             </article>
           </section>
