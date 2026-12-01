@@ -75,13 +75,15 @@ The result was a 3x increase in median output from the R&D organisation.`,
   },
   {
     title: 'CTO (Fractional)',
-    company: 'Ajust',
+    company: 'Ajust (Acquired by Maurice Blackburn)',
     href: 'https://ajust.com.au',
     start_date: new Date('2026').getFullYear(),
     end_date: null,
     description:
-      'Helping Ajust, an AI consumer advocacy platform, launch their product and scale their engineering team and product teams.',
-    extended_description: null,
+      'Took Ajust, an AI consumer advocacy platform, from a three-year-old pre-revenue product to a mature offering. Led the technical direction and steered the product with a lean team through to acquisition by Australian law firm Maurice Blackburn. Ongoing advisory.',
+    extended_description: `When I joined, Ajust's product was three years old and still pre-revenue. I led the technical direction and steered the product with a lean team, turning it into a mature offering, and moved the company toward acquisition by Maurice Blackburn, the Australian law firm.
+
+The acquisition marked a successful exit. I continue to work with the team in an ongoing advisory capacity.`,
   },
   {
     title: 'Founder',
