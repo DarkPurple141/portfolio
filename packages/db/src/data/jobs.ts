@@ -62,10 +62,16 @@ We moved from having a product that was more mechanical turk than real software 
     company: 'Qwilr',
     href: 'https://qwilr.com',
     start_date: new Date('2026').getFullYear(),
-    end_date: null,
+    end_date: new Date('2026').getFullYear(),
     description:
-      'Helping Qwilr, a Series C+ proposal engine and CRM, super charge their internal AI capabilities.',
-    extended_description: null,
+      'Led AI culture and behaviour change at Qwilr, a Series C+ proposal engine and CRM. By auditing bottlenecks, re-evaluating existing approaches and making targeted process changes, we drove a 3x increase in median output across the R&D organisation.',
+    extended_description: `A fractional engagement from February to November 2026. Qwilr was already using AI across R&D, so the work was about pulling more out of tools the team already had rather than introducing new ones:
+
+- Re-evaluated how teams were using AI day to day, and which existing approaches were holding them back.
+- Audited the delivery process end to end to find where work was actually bottlenecked.
+- Made targeted changes to process, rather than a wholesale reorganisation, and backed them with culture and behaviour change across the R&D organisation.
+
+The result was a 3x increase in median output from the R&D organisation.`,
   },
   {
     title: 'CTO (Fractional)',
