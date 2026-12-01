@@ -62,20 +62,28 @@ We moved from having a product that was more mechanical turk than real software 
     company: 'Qwilr',
     href: 'https://qwilr.com',
     start_date: new Date('2026').getFullYear(),
-    end_date: null,
+    end_date: new Date('2026').getFullYear(),
     description:
-      'Helping Qwilr, a Series C+ proposal engine and CRM, super charge their internal AI capabilities.',
-    extended_description: null,
+      'Led AI culture and behaviour change at Qwilr, a Series C+ proposal engine and CRM. By auditing bottlenecks, re-evaluating existing approaches and making targeted process changes, we drove a 3x increase in median output across the R&D organisation.',
+    extended_description: `A fractional engagement from February to November 2026. Qwilr was already using AI across R&D, so the work was about pulling more out of tools the team already had rather than introducing new ones:
+
+- Re-evaluated how teams were using AI day to day, and which existing approaches were holding them back.
+- Audited the delivery process end to end to find where work was actually bottlenecked.
+- Made targeted changes to process, rather than a wholesale reorganisation, and backed them with culture and behaviour change across the R&D organisation.
+
+The result was a 3x increase in median output from the R&D organisation.`,
   },
   {
     title: 'CTO (Fractional)',
-    company: 'Ajust',
+    company: 'Ajust (Acquired by Maurice Blackburn)',
     href: 'https://ajust.com.au',
     start_date: new Date('2026').getFullYear(),
-    end_date: null,
+    end_date: new Date('2026').getFullYear(),
     description:
-      'Helping Ajust, an AI consumer advocacy platform, launch their product and scale their engineering team and product teams.',
-    extended_description: null,
+      'Took Ajust, an AI consumer advocacy platform, from a three-year-old pre-revenue product to a mature offering. Led the technical direction and steered the product with a lean team through to acquisition by Australian law firm Maurice Blackburn. Ongoing advisory.',
+    extended_description: `When I joined, Ajust's product was three years old and still pre-revenue. I led the technical direction and steered the product with a lean team, turning it into a mature offering, and moved the company toward acquisition by Maurice Blackburn, the Australian law firm.
+
+The engagement ran through December 2026 and ended in a successful exit. I continue to work with the team in an ongoing advisory capacity.`,
   },
   {
     title: 'Founder',

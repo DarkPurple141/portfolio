@@ -28,6 +28,8 @@ export const skillsData: Omit<Skill, 'id'>[] = [
   { name: 'Voice agents (STT/TTS)', category: 'AI & LLMs' },
   { name: 'AI SDKs', category: 'AI & LLMs' },
   { name: 'Model Context Protocol', category: 'AI & LLMs' },
+  { name: 'Knowledge graphs', category: 'AI & LLMs' },
+  { name: 'Context systems', category: 'AI & LLMs' },
   { name: 'AI evaluation & guardrails', category: 'AI & LLMs' },
 
   // Design & Product
