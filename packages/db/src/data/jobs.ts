@@ -78,10 +78,12 @@ The result was a 3x increase in median output from the R&D organisation.`,
     company: 'Ajust',
     href: 'https://ajust.com.au',
     start_date: new Date('2026').getFullYear(),
-    end_date: null,
+    end_date: new Date('2026').getFullYear(),
     description:
-      'Helping Ajust, an AI consumer advocacy platform, launch their product and scale their engineering team and product teams.',
-    extended_description: null,
+      'Took Ajust, an AI consumer advocacy platform, from a three-year-old pre-revenue product to a mature offering. Led the technical direction and steered the product with a lean team. Ongoing advisory.',
+    extended_description: `When I joined, Ajust's product was three years old and still pre-revenue. I led the technical direction and steered the product with a lean team, turning it into a mature offering.
+
+The engagement ran through December 2026, and I continue to work with the team in an ongoing advisory capacity.`,
   },
   {
     title: 'Founder',
