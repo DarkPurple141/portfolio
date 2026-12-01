@@ -23,6 +23,11 @@ async function main() {
     where: { email: 'alex.hinds141@gmail.com' },
     include: { socials: true },
   })
+  // Work sites already appear in Experience; keep the footer to one line.
+  const WORK_SITES = ['https://usehalyard.ai', 'https://halyard.studio']
+  if (user) {
+    user.socials = user.socials.filter((s) => !WORK_SITES.includes(s.url))
+  }
 
   const skillsByCategory = skills.reduce(
     (acc, skill) => {
