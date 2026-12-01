@@ -9,13 +9,10 @@ import * as portfolio from './portfolio.js'
  * It runs through the Vercel AI Gateway (auth via `AI_GATEWAY_API_KEY`), so the
  * model is given as a bare `creator/model` slug. Override with `CHAT_MODEL`.
  *
- * Default is Kimi k2.6: this is a public, unauthenticated endpoint answering
- * scoped questions over a small dataset, so a cheap, fast model is the right
- * cost/latency choice (~3-4x cheaper than Claude Sonnet on the Gateway). Set
- * `CHAT_MODEL=anthropic/claude-sonnet-4.6` (or `anthropic/claude-opus-4.8`) to
- * upgrade to Claude.
+ * Prefer the team's OpenAI key. Use Vertex for the independent fallback.
  */
-const MODEL = process.env.CHAT_MODEL ?? 'moonshotai/kimi-k2.6'
+const DEFAULT_MODEL = 'openai/gpt-5.6-luna'
+const MODEL = process.env.CHAT_MODEL ?? DEFAULT_MODEL
 
 const SYSTEM_PROMPT = `You are the portfolio assistant for Al Hinds (also known as Alex Hinds), a software engineer. You live on Al's portfolio site and your one job is to help visitors learn about Al — his work experience, the projects and writing he's published, his education, and his technical skills.
 
@@ -98,6 +95,15 @@ const tools = {
 export async function streamChat(messages: UIMessage[]) {
   return streamText({
     model: MODEL,
+    ...(MODEL === DEFAULT_MODEL && {
+      providerOptions: {
+        gateway: {
+          only: ['openai', 'vertex'],
+          order: ['openai', 'vertex'],
+          models: ['openai/gpt-4o-mini', 'google/gemini-3.1-flash-lite'],
+        },
+      },
+    }),
     system: SYSTEM_PROMPT,
     messages: await convertToModelMessages(messages),
     tools,
