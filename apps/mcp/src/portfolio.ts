@@ -33,7 +33,13 @@ export async function getPost(slug: string) {
 }
 
 export async function getJobs() {
-  return prisma.job.findMany({ orderBy: { start_date: 'desc' } })
+  return prisma.job.findMany({
+    orderBy: [
+      { start_date: 'desc' },
+      { end_date: { sort: 'desc', nulls: 'first' } },
+      { id: 'asc' },
+    ],
+  })
 }
 
 export async function getQualifications() {
